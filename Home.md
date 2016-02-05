@@ -2,7 +2,7 @@ Flashfork is an add-on for the popular Anki flashcard program that adds a featur
 
 A help page with screenshots is available [here](https://github.com/sillsdev/flashgrid/wiki/Getting-started-by-cloning-an-existing-deck-with-FlashFork).
 
-WARNINGS: The reason Anki does not include this functionality is that copying cards for the purpose of using them in a single deck could easily be misused instead of properly creating additional flashcard types. Use at your own risk; it is possible that it will start making incomplete copies if Anki changes in the future.
+WARNING: Use at your own risk; it is possible that FlashFork will start making incomplete copies if Anki changes in the future. The reason Anki does not include copying functionality is that copying cards and putting them back in their original deck could easily be misused to create unnecessary redundant copies, instead of simply creating proper new flashcard types.
 
 The ID number for FlashFork: 
 https://ankiweb.net/shared/info/558884301
